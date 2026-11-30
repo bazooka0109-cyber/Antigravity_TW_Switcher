@@ -1,0 +1,37 @@
+{
+  "manifest_version": 3,
+  "name": "Antigravity 網頁版繁體中文化",
+  "version": "1.2.0",
+  "description": "輕量、非破壞性的 Google Antigravity 網頁版繁體中文（台灣用語）介面翻譯擴充功能，自動避開程式碼與輸入區。",
+  "permissions": ["storage", "activeTab"],
+  "icons": {
+    "16": "icons/icon16.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
+  "action": {
+    "default_title": "Antigravity 網頁版繁體中文化",
+    "default_popup": "popup.html",
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "48": "icons/icon48.png",
+      "128": "icons/icon128.png"
+    }
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "https://antigravity.google/*",
+        "https://*.antigravity.google/*",
+        "https://antigravity.google.com/*",
+        "https://*.antigravity.google.com/*"
+      ],
+      "exclude_matches": [
+        "https://antigravity.google/docs/*",
+        "https://antigravity.google/blog/*"
+      ],
+      "js": ["dict.js", "content.js"],
+      "run_at": "document_idle"
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Antigravity 網頁版繁體中文化</title>
+  <link rel="stylesheet" href="popup.css" />
+</head>
+<body>
+  <div class="container">
+    <header class="header">
+      <div class="brand">
+        <img src="icons/icon48.png" alt="Logo" class="logo" />
+        <div>
+          <h1>Antigravity 繁中化</h1>
+          <p class="subtitle">網頁版輕量繁體中文介面</p>
+        </div>
+      </div>
+      <span id="statusBadge" class="badge badge-on">已啟用</span>
+    </header>
+
+    <section class="card toggle-card">
+      <div class="toggle-info">
+        <div class="toggle-title">啟用繁體中文介面</div>
+        <div class="toggle-desc">自動避開程式碼、終端機與輸入框</div>
+      </div>
+      <label class="switch" aria-label="切換繁體中文介面">
+        <input type="checkbox" id="enableToggle" checked />
+        <span class="slider"></span>
+      </label>
+    </section>
+
+    <section class="stats-grid">
+      <div class="stat-box">
+        <span class="stat-label">本頁已翻譯項目</span>
+        <strong id="translatedCount" class="stat-value">—</strong>
+      </div>
+      <div class="stat-box">
+        <span class="stat-label">內建詞彙數</span>
+        <strong id="dictSize" class="stat-value">—</strong>
+      </div>
+    </section>
+
+    <section class="card custom-card">
+      <div class="custom-header">
+        <label for="customRules" class="custom-title">自訂補充詞典</label>
+        <span class="hint">每行一條：英文 = 中文</span>
+      </div>
+      <textarea
+        id="customRules"
+        rows="4"
+        placeholder="範例：&#10;New Workspace = 新增工作區&#10;Run Tests = 執行測試"
+        spellcheck="false"
+      ></textarea>
+      <div class="custom-actions">
+        <button id="scanBtn" class="btn-secondary" type="button" title="複製本頁尚未翻譯的英文介面文字，方便快速補齊詞典">掃描未翻譯文字</button>
+        <button id="saveBtn" class="btn-primary" type="button">儲存並套用</button>
+      </div>
+      <div id="saveMsg" class="save-msg"></div>
+    </section>
+
+    <footer class="footer">
+      <span>適用網域：antigravity.google / antigravity.google.com</span>
+      <span>v1.2.0</span>
+    </footer>
+  </div>
+
+  <script src="dict.js"></script>
+  <script src="popup.js"></script>
+</body>
+</html>
