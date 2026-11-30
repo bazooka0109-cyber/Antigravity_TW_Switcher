@@ -1,7 +1,7 @@
 [README.md](https://github.com/user-attachments/files/35596405/README.md)
 # Antigravity 網頁版繁體中文化（輕量 Chrome 擴充功能）
 
-一個零依賴、純本機執行的 Manifest V3 Chrome / Edge 擴充功能，將 Google Antigravity 網頁版介面即時轉換為繁體中文（台灣用語）。
+一個純本機執行的 Manifest V3 Chrome / Edge 擴充功能，將 Google Antigravity 網頁版介面即時轉換為繁體中文（台灣用語）。
 
 ## 特色
 
