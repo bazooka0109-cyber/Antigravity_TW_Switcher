@@ -27,39 +27,27 @@
 此功能在擴充工具重新安裝後，字詞資料庫會消失，需要重新操作，未來會考慮定期更新...(如果有時間的話..)
 
 
-Antigravity Web Traditional Chinese Localization (Lightweight Chrome Extension)
+## Antigravity Web Traditional Chinese Localization (Lightweight Chrome Extension)
 A purely local Manifest V3 Chrome / Edge extension that translates the Google Antigravity web interface into Traditional Chinese (Taiwan usage) in real time.
 
-Features
+## Features
 Non-destructive Translation: Modifies only text nodes and placeholder / title / aria-label attributes without breaking the React component structure.
-
 Code & Input Area Protection: Automatically skips <pre>, <code>, [contenteditable], Monaco Editor, and terminal areas to prevent accidental translation of code or variables.
-
 One-Click Live Toggle: Click the extension icon to enable or disable translation at any time. Disabling it immediately restores the original English text losslessly without refreshing the page.
-
 Custom Supplementary Dictionary: If new terms appear after an interface update, you can add them on the fly in the popup window using the English = Chinese format.
-
 100% Local, Zero Telemetry: Requires only storage and activeTab permissions and never connects to any external servers.
 
-Installation (Chrome / Edge / Brave)
+## Installation (Chrome / Edge / Brave)
 Download or extract the entire antigravity-web-zh-tw folder to your computer (it is recommended to place it in a location you won't accidentally delete).
-
 Enter chrome://extensions/ in your browser's address bar (for Edge, enter edge://extensions/).
-
 Enable Developer mode in the top-right corner.
-
 Click Load unpacked in the top-left corner.
-
 Select the antigravity-web-zh-tw folder to complete the installation.
-
 Refresh the Antigravity webpage for the changes to take effect!
-
 If Your Antigravity URL Is Not in the Default List
 Open manifest.json, add the corresponding domain to content_scripts[0].matches, and click the reload icon on chrome://extensions/.
 
-Usage
+## Usage
 After installation, the extension icon will appear next to the address bar. While in the Antigravity environment, click Enable Traditional Chinese Interface (啟用繁體中文介面) to translate the page in real time.
-
 If an Antigravity update introduces new untranslated terms, stay on the untranslated screen, click "Scan Untranslated Text" (掃描未翻譯文字) → "Save and Apply" (儲存並套用), and reopen Antigravity to get the updated translations.
-
 Note: Reinstalling the extension will clear the custom dictionary database, so you will need to repeat this process. Regular updates may be considered in the future... (if I have time...)
